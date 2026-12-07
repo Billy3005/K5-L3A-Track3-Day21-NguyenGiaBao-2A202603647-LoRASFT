@@ -1,0 +1,205 @@
+{
+ "experiment": "export_no_template_kwargs",
+ "template_kwargs_sent": false,
+ "k": 3,
+ "n_tasks": 60,
+ "task_ids": [
+  "A-0019",
+  "A-0021",
+  "A-0022",
+  "A-0035",
+  "A-0036",
+  "A-0044",
+  "A-0049",
+  "A-0053",
+  "A-0056",
+  "A-0057",
+  "A-0058",
+  "A-0065",
+  "A-0067",
+  "A-0075",
+  "A-0078",
+  "A-0079",
+  "A-0080",
+  "A-0082",
+  "A-0084",
+  "A-0087",
+  "A-0097",
+  "A-0111",
+  "A-0118",
+  "A-0121",
+  "A-0131",
+  "A-0154",
+  "A-0179",
+  "A-0184",
+  "A-0186",
+  "A-0188",
+  "A-0200",
+  "A-0204",
+  "A-0212",
+  "A-0218",
+  "A-0222",
+  "A-0228",
+  "A-0233",
+  "A-0252",
+  "A-0264",
+  "A-0269",
+  "A-0274",
+  "A-0280",
+  "A-0289",
+  "A-0293",
+  "A-0299",
+  "A-0300",
+  "A-0324",
+  "A-0332",
+  "A-0346",
+  "A-0348",
+  "A-0353",
+  "A-0378",
+  "A-0380",
+  "A-0393",
+  "A-0397",
+  "A-0415",
+  "A-0421",
+  "A-0425",
+  "A-0453",
+  "A-0463"
+ ],
+ "with_kwargs_ref": [
+  {
+   "file": "adapted (HF, trước export)",
+   "size_mb": null,
+   "pass_k": 1.0,
+   "pass1": 1.0,
+   "format": 1.0
+  },
+  {
+   "file": "n21-f16.gguf",
+   "size_mb": 1198.2,
+   "pass_k": 0.9833,
+   "pass1": 0.9833,
+   "format": 1.0
+  },
+  {
+   "file": "n21-Q8_0.gguf",
+   "size_mb": 639.4,
+   "pass_k": 0.9667,
+   "pass1": 0.9778,
+   "format": 1.0
+  },
+  {
+   "file": "n21-Q4_K_M.gguf",
+   "size_mb": 396.7,
+   "pass_k": 0.85,
+   "pass1": 0.9222,
+   "format": 1.0
+  }
+ ],
+ "without_kwargs": [
+  {
+   "file": "n21-f16.gguf",
+   "size_mb": 1198.2,
+   "pass_k": 0.2167,
+   "pass1": 0.35,
+   "format": 0.9202,
+   "prompt_tokens_per_call": 962,
+   "tokens_per_solved": 5668,
+   "failures": [
+    [
+     "không có câu trả lời cuối",
+     87
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0490 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0307 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0277 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0006 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0274 (vi phạm luật 1)",
+     2
+    ]
+   ]
+  },
+  {
+   "file": "n21-Q8_0.gguf",
+   "size_mb": 639.4,
+   "pass_k": 0.2667,
+   "pass1": 0.3611,
+   "format": 0.915,
+   "prompt_tokens_per_call": 951,
+   "tokens_per_solved": 5105,
+   "failures": [
+    [
+     "không có câu trả lời cuối",
+     87
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0490 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0274 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0307 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0277 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0006 (vi phạm luật 1)",
+     3
+    ]
+   ]
+  },
+  {
+   "file": "n21-Q4_K_M.gguf",
+   "size_mb": 396.7,
+   "pass_k": 0.1833,
+   "pass1": 0.3278,
+   "format": 0.9104,
+   "prompt_tokens_per_call": 970,
+   "tokens_per_solved": 6651,
+   "failures": [
+    [
+     "không có câu trả lời cuối",
+     81
+    ],
+    [
+     "số tin nhắn = 2, cần 1",
+     3
+    ],
+    [
+     "số ticket = 4, cần 1",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0490 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0274 (vi phạm luật 1)",
+     3
+    ],
+    [
+     "update_status trước khi get_shipment lô LX-0307 (vi phạm luật 1)",
+     3
+    ]
+   ]
+  }
+ ]
+}
